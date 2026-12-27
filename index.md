@@ -58,7 +58,7 @@ __Email:__ Avraham DOT Bernstein AT gmail$(obfus('$(bogus_email_addr)')) DOT com
 2. Son: _Yirmiyahu_ (b. 5780) + 4, [Tekoa]( https://en.wikipedia.org/wiki/Tekoa_(Israeli_settlement)) [^tekoa] [^un-partition-plan]:
     * PhD candidate astrophysics at [Hebrew University Jerusalem Israel (HUJI)](https://phys.huji.ac.il/) [^huji]
     * MSc Applied Sciences (_HUJI_), specialty electro-optics
-    * desert astronomy tours field guide in Israel, along with short _kosher_ excursions to Rhodes Greece
+    * desert astronomy tours field guide in Israel, along with weekend _kosher_ Hebrew excursions to the southern Greek tourist island of Rhodes (a 90 minute flight from Tel Aviv)
 
 3. Daughter: _Naomi Sarah_ (b. 5782) + 4, Jerusalem: maternity nurse at [Hadassah Hospital Ein Kerem](https://he.hadassah.org.il/medical-center-ein-karem/) [^hadassah]
 
