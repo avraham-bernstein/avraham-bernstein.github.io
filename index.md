@@ -55,16 +55,16 @@ __Email:__ Avraham DOT Bernstein AT gmail$(obfus('$(bogus_email_addr)')) DOT com
 
 1. Wife: <i>Judy DOT Bernstein1 AT gmail$(obfus('$(bogus_email_addr)')) DOT com</i>, +$(obfus('$(bogus_email_addr)'))972.50.751-5111: designer of Judaica and natural cosmetics
 
-2. Son: _Yirmiyahu_ (b. 5740) + 4, [Tekoa]( https://en.wikipedia.org/wiki/Tekoa_(Israeli_settlement)) [^tekoa] [^un-partition-plan]:
+2. Son: _Yirmiyahu_ (b. [5740](https://www.hebcal.com/hebcal?v=1&year=5740&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, [Tekoa]( https://en.wikipedia.org/wiki/Tekoa_(Israeli_settlement)) [^tekoa] [^un-partition-plan]:
     * PhD candidate astrophysics at [Hebrew University Jerusalem Israel (HUJI)](https://phys.huji.ac.il/) [^huji]
     * MSc Applied Sciences (_HUJI_), specialty electro-optics
     * desert astronomy tours field guide in Israel, and Shabbat weekend kosher Hebrew astronomy excursions to the southern Greek tourist island of [Rhodes](https://en.wikipedia.org/wiki/Rhodes) (a 90 minute flight from Tel Aviv)
 
-3. Daughter: _Naomi Sarah_ (b. 5742) + 4, Jerusalem: maternity nurse at [Hadassah Hospital Ein Kerem](https://he.hadassah.org.il/medical-center-ein-karem/) [^hadassah]
+3. Daughter: _Naomi Sarah_ (b. [5742](https://www.hebcal.com/hebcal?v=1&year=5742&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, Jerusalem: maternity nurse at [Hadassah Hospital Ein Kerem](https://he.hadassah.org.il/medical-center-ein-karem/) [^hadassah]
 
-4. Daughter: _Carmiella_ (b. 5744) + 1, [Pardes Hanna](https://en.wikipedia.org/wiki/Pardes_Hanna-Karkur): classical musician cellist and conservatory teacher
+4. Daughter: _Carmiella_ (b. [5744](https://www.hebcal.com/hebcal?v=1&year=5744&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 1, [Pardes Hanna](https://en.wikipedia.org/wiki/Pardes_Hanna-Karkur): classical musician cellist and conservatory teacher
 
-5. Son: _Asher_ (b. 5748) + 4, [Mitzpeh Yericho]( https://en.wikipedia.org/wiki/Mitzpe_Yeriho) region[^yericho]: environmental scientist at [Jerusalem Municipality](https://www.jerusalem.muni.il/en)
+5. Son: _Asher_ (b. [5748](https://www.hebcal.com/hebcal?v=1&year=5748&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, [Mitzpeh Yericho]( https://en.wikipedia.org/wiki/Mitzpe_Yeriho) region[^yericho]: environmental scientist at [Jerusalem Municipality](https://www.jerusalem.muni.il/en)
 
 ## Links
 
