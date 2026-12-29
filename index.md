@@ -59,7 +59,7 @@ __Email:__ Avraham DOT Bernstein AT gmail$(obfus('$(bogus_email_addr)')) DOT com
 2. Son: _Yirmiyahu_ (b. [5740](https://www.hebcal.com/hebcal?v=1&year=5740&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, [Tekoa]( https://en.wikipedia.org/wiki/Tekoa_(Israeli_settlement)) [^tekoa] [^un-partition-plan]:
     * PhD candidate astrophysics at [Hebrew University Jerusalem Israel (HUJI)](https://phys.huji.ac.il/) [^huji]
     * MSc Applied Sciences (_HUJI_), specialty electro-optics
-    * desert astronomy tours field guide in Israel, and Shabbat weekend kosher Hebrew astronomy excursions to the southern Greek tourist island of [Rhodes](https://en.wikipedia.org/wiki/Rhodes) (a 90 minute flight from Tel Aviv)
+    * desert astronomy tours field guide in Israel, and Shabbat weekend kosher Hebrew astronomy excursions to the southern Greek island of [Rhodes](https://en.wikipedia.org/wiki/Rhodes) (a 90 minute flight from Tel Aviv)
 
 3. Daughter: _Naomi Sarah_ (b. [5742](https://www.hebcal.com/hebcal?v=1&year=5742&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, Jerusalem: maternity nurse at [Hadassah Hospital Ein Kerem](https://www.hadassah.org.il/en/hadassahuniversityhospitaleinkerem/) [^hadassah]
 
