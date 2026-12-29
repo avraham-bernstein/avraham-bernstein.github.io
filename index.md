@@ -23,6 +23,7 @@ __Email:__ Avraham DOT Bernstein AT gmail$(obfus('$(bogus_email_addr)')) DOT com
 <br/>__City:__ Jerusalem 9727433 ISRAEL
 <br/>__Time Zone:__ [UTC +02:00/+03:00 (winter/summer)](https://www.timeanddate.com/worldclock/israel/jerusalem)
 <br/>__[Shabbat Observant](https://www.chabad.org/library/article_cdo/aid/633659/jewish/What-Is-Shabbat.htm):__ Not accessible electronically nor engaging in any business activities from Fri. evening ([Jerusalem time](https://www.chabad.org/calendar/candlelighting_cdo/locationId/247/locationType/1/jewish/Candle-Lighting.htm)) beginning 1 hour before sunset until Sat. night 1 hour after sunset, nor on [Jewish holidays](https://www.hebcal.com/holidays/2026?i=on)
+<br/>__Hebrew Year of Birth:__ [5716](https://www.hebcal.com/hebcal?v=1&year=5716&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off); __Israeli ID:__ xxxxxxx67
 <br/>__[Creative Commons](https://creativecommons.org/):__ __Copyright__ &copy; Avraham Bernstein, Israel, 2026 [CC BY 4.0]( https://creativecommons.org/licenses/by/4.0/ )
 <br/>__Most Recent Version:__ [$(www)]($(www))
 <br/>__Last Update:__ $(now)
@@ -60,7 +61,7 @@ __Email:__ Avraham DOT Bernstein AT gmail$(obfus('$(bogus_email_addr)')) DOT com
     * MSc Applied Sciences (_HUJI_), specialty electro-optics
     * desert astronomy tours field guide in Israel, and Shabbat weekend kosher Hebrew astronomy excursions to the southern Greek tourist island of [Rhodes](https://en.wikipedia.org/wiki/Rhodes) (a 90 minute flight from Tel Aviv)
 
-3. Daughter: _Naomi Sarah_ (b. [5742](https://www.hebcal.com/hebcal?v=1&year=5742&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, Jerusalem: maternity nurse at [Hadassah Hospital Ein Kerem](https://he.hadassah.org.il/medical-center-ein-karem/) [^hadassah]
+3. Daughter: _Naomi Sarah_ (b. [5742](https://www.hebcal.com/hebcal?v=1&year=5742&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 4, Jerusalem: maternity nurse at [Hadassah Hospital Ein Kerem](https://www.hadassah.org.il/en/hadassahuniversityhospitaleinkerem/) [^hadassah]
 
 4. Daughter: _Carmiella_ (b. [5744](https://www.hebcal.com/hebcal?v=1&year=5744&yt=H&i=on&maj=on&min=on&nx=on&mf=on&ss=on&mod=on&mm=0&lg=s&d=on&c=off&geo=none&zip=&geonameid=&b=18&M=on&td=&m=&ue=off)) + 1, [Pardes Hanna](https://en.wikipedia.org/wiki/Pardes_Hanna-Karkur): classical musician cellist and conservatory teacher
 
