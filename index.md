@@ -1,5 +1,5 @@
 $py(
-now = '2026-12-30'
+now = '2026-12-31'
 DOT = '&#x2022;'
 
 bogus_email_addr = 'barry.soetoro@whitehouse.gov'
@@ -127,7 +127,7 @@ Therefore I feel compelled to write a short paragraph about what is very importa
     <li>Additionally I have protected my email address against an automated HTML parse by inserting an embedded "invisible" [CSS](https://en.wikipedia.org/wiki/CSS) bogus email address which would likely trip up a typical automated harvester, e.g. `<span style="display:none">bozo@the-clown.com</span>`. There are many other CSS hacks that could be used.
     <li>I camouflaged my photo using the _FOSS_ [GIMP](https://www.gimp.org/) blurring filters (i.e. Gaussian, "oilify", and "clothify") while overlaying the result with my "rippled" email address as a large visible watermark which I have strategically placed to obscure my nose tip and my nostrils which are important feature metrics. The camouflaged photo provides a "kind of" [two factor authentication (2FA)]( https://en.wikipedia.org/wiki/Multi-factor_authentication) because if any rogue site were to post it then any skeptic could easily question it by sending me an email.      
     <li>There are commercial [de-identification (D-ID)](https://en.wikipedia.org/wiki/De-identification) applications that obscure photos with nearly unobservable distortion where the obscured photo would intentionally fail to pass high quality photo ID techniques such as a passport scanner.
-    <li>An interesting new _FOSS_ D-ID technique (patentable?) would be to inject a barely visible [Eurion currency watermark]( https://en.wikipedia.org/wiki/EURion_constellation) into a photograph, because an Eurion currency watermark would render such a photograph uncopyable by all commercial imaging software for fear that currency is being counterfeit.</li>
+    <li>An interesting new _FOSS_ D-ID technique (patentable?) would be to inject a barely visible [Eurion currency watermark]( https://en.wikipedia.org/wiki/EURion_constellation) into an image, because such a watermark would render the image unprintable by all commercial imaging software for fear that currency is being counterfeit.</li>
     </ul>
 
 [^tekoa]: __Tekoa:__ Contrary to most of the world's claims referring to Tekoa as an "internationally _unrecognized_ illegal settlement", Tekoa was originally established by the Kingdom of Israel before the time of King David c. 1000 BCE. The _Tanakh_ (English: Hebrew Bible) states that (1) King David fled to Tekoa when King Saul was pursuing him, (2) King David was convinced by the "wise woman" of Tekoa to pardon his son _Avshalom_, and (3) the prophet _Amos_ was from Tekoa. In modern times, in 1947, the _UN_ allocated _Judea and Samaria_ (aka the "West Bank"), where Tekoa is located, to the fledgling State of Israel, but Jordan illegally occupied it with the help of British army. In 1967 when Jordan participated in the pan Arab war attempt to _annihilate_ Israel, but via Divine Providence Israel's _IDF_ liberated the territories.
